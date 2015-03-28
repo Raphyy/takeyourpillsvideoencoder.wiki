@@ -12,12 +12,12 @@
 
 You can easily:
   * Encode your videos into different formats:
-    * **Standard Definition**: 640x360
-    * **High Definition**: 1280x720 and 1920x1080
-    * **User-defined** format to be defined:
+    * Standard Definition: 640x360
+    * High Definition: 1280x720 and 1920x1080
+    * User-defined format to be defined:
       * Resolution
       * Part: select the part you want to keep (for example from 3s to 10s)
-  * **Extract an image** as a preview
+  * Extract an image as a preview
 
 Here is the main window:
 
@@ -35,14 +35,14 @@ Here is the preview window:
 
 ## Windows ##
 
-Take Your Pills is a standalone application which means everything you need is already included in the package:
+Take Your Pills is a standalone application which means **everything you need is already included** in the package:
   * **Take Your Pills Video Encoder files**: application, config file and DDLs
   * **FFMPEG files**: application and DDLs
   * **MP4Box files**: application and DDLs
 
 ## Linux ##
 
-As explained previously, everything you need is already included in the package except the GPAC library but this dependency will be satisfied during the package installation.
+As explained previously, **everything you need is already included** in the package except the GPAC library but this dependency will be satisfied during the package installation.
 
 
 
