@@ -1,1 +1,1 @@
-dsfg
+Downloads page: https://github.com/Raphyy/takeyourpillsvideoencoder/releases
