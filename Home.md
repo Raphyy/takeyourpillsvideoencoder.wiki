@@ -1,7 +1,9 @@
 # Downloads #
 
 [![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/windowsDownload.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-windows.msi)
+
 [![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxX64Download.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-linux-x64.deb)
+
 [![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxX86Download.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-linux-x86.deb)
 
 # Presentation #
