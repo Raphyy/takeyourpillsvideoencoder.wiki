@@ -21,7 +21,6 @@ You can easily:
 
 Here is the main window:
 
-![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/windowsMain.png)
 ![http://takeyourpills.fr/wp-content/uploads/typve/wiki/windowsMain.png](http://takeyourpills.fr/wp-content/uploads/typve/wiki/windowsMain.png)
 ![http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxMain.png](http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxMain.png)
 
