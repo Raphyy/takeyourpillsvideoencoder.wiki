@@ -81,4 +81,4 @@ Remember, a log file is created after every execution of **Take Your Pills Video
 
 If you experience any problems or bugs, you can tell us about it here:
 
-http://code.google.com/p/take-your-pills-video-encoder/issues/list
+https://github.com/Raphyy/takeyourpillsvideoencoder/issues
