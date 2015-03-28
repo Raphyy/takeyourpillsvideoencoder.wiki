@@ -1,11 +1,3 @@
-# Downloads #
-
-[![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/windowsDownload.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-windows.msi)
-
-[![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxX64Download.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-linux-x64.deb)
-
-[![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxX86Download.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-linux-x86.deb)
-
 # Presentation #
 
 **Take Your Pills Video Encoder** is a **free and simple video encoder for JW Player** because we know encoding videos can be painful!
@@ -77,6 +69,17 @@ Your choice is not limited to applications (FFMPEG and MP4Box) included in the p
 Remember, a log file is created after every execution of **Take Your Pills Video Encoder**; this can help you if you are trying to define your own command lines:
   * Windows: `C:\Users\<LOGIN>\AppData\Local\VirtualStore\Program Files (x86)\Take Your Pills Video Encoder\1.0.0.66`
   * Linux: `/home/<LOGIN>/typve.log`
+
+
+
+# Downloads #
+
+[![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/windowsDownload.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-windows.msi)
+
+[![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxX64Download.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-linux-x64.deb)
+
+[![](http://takeyourpills.fr/wp-content/uploads/typve/wiki/linuxX86Download.png)](http://take-your-pills-video-encoder.googlecode.com/files/typve-1.0.0.66-linux-x86.deb)
+
 
 
 # Report Issues #
